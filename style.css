@@ -127,3 +127,310 @@
   align-items: center;
   background-color: transparent;
 }
+
+/* note section */
+
+
+#Box {
+  width: auto;
+  height: 450px;
+}
+
+#Box .Box-content {
+  text-align: center;
+  padding-top: 40px;
+}
+
+#Box .Box-content h1 {
+  font-size: 48px;
+  color: #001931;
+  font-weight: 600;
+}
+
+#Box .Box-content p {
+  font-size: 16px;
+  color: #627382;
+  padding-top: 16px;
+}
+
+#Box .Box-container {
+  padding-top: 50px;
+  padding-right: 120px;
+  padding-bottom: 50px;
+  padding-left: 130px;
+  /* border: 1px solid red; */
+  display: flex;
+  gap: 24px;
+  overflow: visible;
+  /* box-shadow: 0 8px 24px white */
+}
+
+#Box .Box-container .Box-container-X {
+  background-color: white;
+  height: 300px;
+  width: 322px;
+  box-shadow: 0 60px 60px rgb(163, 157, 157);
+  text-align: center;
+  border-radius: 10px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  gap: 18px;
+}
+
+#Box .Box-container .Box-container-X .png {
+  width: 60px;
+  height: 60px;
+  background-color: #f54141;
+  border-radius: 50%;
+}
+
+#Box .Box-container .Box-container-X h2 {
+  font-size: 26px;
+  color: #001931;
+}
+
+#Box .Box-container .Box-container-X p {
+  font-size: 16px;
+  color: #627382;
+}
+
+/* brain */
+#Brain {
+  padding-top: 150px;
+  padding-bottom: 120px;
+  padding-left: 120px;
+  padding-right: 120px;
+  display: flex;
+  gap: 150px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#Brain .Brain-content {
+  align-items: center;
+  text-align: left;
+  margin-top: 16px;
+  padding-left: 0;
+}
+
+#Brain .Brain-content h6 {
+  font-size: 16px;
+  color: #30b868;
+  font-weight: 500;
+}
+
+#Brain .Brain-content h2 {
+  /* background-color: #000000; */
+  font-size: 48px;
+  color: #001931;
+  padding-top: 5px;
+  font-weight: 700;
+}
+
+#Brain .Brain-content p {
+  /* background-color: red; */
+  font-size: 16px;
+  font-weight: 400;
+  padding-top: 5px;
+  color: #627382;
+}
+
+#Brain .Brain-content .Brain-Flex li {
+  /* background-color: #30b868; */
+  display: flex;
+  align-items: flex-start;
+  color: #001931;
+  padding-top: 20px;
+  padding-left: 0px;
+  list-style-position: outside;
+  list-style: none;
+  font-weight: 500;
+  font-size: 16px;
+  position: relative;
+}
+
+#Brain .Brain-content .Brain-Flex li::before {
+  content: "✓";
+  /* position: absolute; */
+  left: 0;
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #22c55e;
+  color: #ffffff;
+  font-size: 16px;
+  margin-top: 2px;
+  margin-right: 8px;
+}
+
+/* challenges */
+
+#cha{
+    height: 500px;
+    width: auto;
+    background-color: #ffffff;
+    /* border: 1px solid red; */
+    padding-top: 0px;
+     padding-left: 120px;
+    padding-right: 120px;
+    /* padding-bottom: 120px; */
+    text-align: center;
+
+}
+
+#cha .cha-1{
+    background-color: #F7F6F2;
+    height: 380px;
+    width: 100%;
+    /* padding-top: 120px; */
+    /* padding-left: 120px;
+    padding-right: 120px;
+    padding-bottom: 120px; */
+
+    
+
+}
+
+
+#cha .cha-1 .cha-a{
+    /* background-color: yellow; */
+    padding-top: 80px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 24px;
+
+}
+
+#cha .cha-1 .cha-a h2{
+    font-size: 38px;
+    font-weight: 700;
+    color: #001931;
+
+}
+
+#cha .cha-1 .cha-a p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #627382;
+    padding-top: 5px;
+}
+
+
+#cha {
+  height: 500px;
+  width: auto;
+  background-color: #ffffff;
+  padding-top: 0px;
+  padding-left: 120px;
+  padding-right: 120px;
+
+  text-align: center;
+}
+
+#cha .cha-1 {
+  background-color: #f7f6f2;
+  height: 380px;
+  width: 100%;
+}
+
+#cha .cha-1 .cha-a {
+  padding-top: 80px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 24px;
+}
+#cha .cha-1 .cha-a h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #001931;
+}
+#cha .cha-1 .cha-a p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #627382;
+  padding-top: 16px;
+}
+
+#cha .cha-1 .cha-b button {
+  color: #ffffff;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 5px;
+  background-color: #469165;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  align-items: center;
+}
+
+#cha .cha-1 .cha-b p {
+  padding-top: 16px;
+  font-size: 16px;
+  color: #627382;
+  font-weight: 400;
+}
+
+
+/* footer */
+ font-we ight: 400;
+}
+
+#footer {
+  background-color: #001931;
+  height: 348px;
+  width: auto;
+}
+
+
+#footer .footer-x {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 120px;
+  padding-left: 120px;
+  padding-right: 120px;
+  padding-bottom: 80px;
+}
+
+#footer .footer-x .footer-a p {
+
+  /* background-color: red; */
+  font-size: 20px;
+  line-height: 28px;
+  color: #FFFFFF;
+  font-weight: 500;
+
+}
+
+
+#footer .footer-y {
+  text-align: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-top: 1px solid white;
+  padding-top: 5px;
+}
+
+#footer .footer-y .footer-b {
+  font-size: 18px;
+  font-weight: 400;
+  color: #FAFAFA;
+  /* border-top: 1px solid white; */
+  display: inline-block;
+  padding-top: 25px;
+  /* border-top: 1px solid white; */
+
+
+
+}
+
+button {
+  cursor: pointer;
+}
