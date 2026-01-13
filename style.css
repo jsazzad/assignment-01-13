@@ -1,58 +1,129 @@
+* {
+  margin: 0px;
+  /* background-color: blue; */
+}
+
 .inter-font {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
-}
-
-body {
-  /* background-color: aqua; */
-  /* font-size: 50px; */
-}
-
 #nav {
-  background-color: white;
-  border: 1px solid red;
-  height: 92px;
-  width: auto;
-  text-align: center;
+  /* border-bottom: 1px solid rgb(24, 6, 6); debug */
 }
 
 #nav .main-nav {
-  /* background-color: red; */
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  height: 88px;
+  padding: 0 136px;
 }
 
-#nav .main-nav .nav-1 {
-  /* background-color: aqua; */
+#nav .nav-1 img {
   height: 60px;
-  width: 139px;
-  padding-top: 16px;
-  padding-bottom: 16px;
-  padding-left: 120px;
 }
 
-#nav .main-nav .nav-2 {
+
+#nav .nav-2 {
   display: flex;
-  /* gap: 32px; */
-  height: 24px;
-  width: 365px;
-  justify-content: space-between;
-  padding-top: 34px;
-  padding-bottom: 34px;
-  /* padding-left: 605px; */
-  /* padding-right: 630px; */
-  /* text-align: center; */
+  gap: 32px;
 }
 
-#nav .main-nav .nav-3 {
-  /* text-align: center; */
-  padding-top: 36px;
-  padding-bottom: 36px;
-  padding-right: 136px;
-  /* height: 19px; */
-  /* width: 123px; */
-  /* background-color: #469165; */
+
+#nav .nav-3 button {
+  padding: 10px 20px;
   font-size: 16px;
+  background-color: #469165;
+ 
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+/* banner */
+
+#banner {
+  width: auto;
+  height: 675px;
+  /* border: 5px solid red; */
+  border: 24px 0 0 0;
+  align-items: center;
+  background-image: url(./B13-A01-Knowledge-Vault/assets/hero-bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#banner .banner-content {
+  text-align: center;
+  padding: 116px 120px 180px 120px;
+}
+
+#banner .banner-content .written-content {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 12px;
+  background-color: #ffffff;
+  border-radius: 40px;
+  color: #276941;
+}
+
+#banner .banner-content .written-content::before {
+  content: "Ea";
+  width: 8px;
+  height: 8px;
+  border-radius: 500%;
+  background: #276941;
+  border-color: #276941;
+}
+
+#banner .banner-content .content-x {
+  color: white;
+  padding-top: 16px;
+  font-size: 80px;
+}
+
+#banner .banner-content .content-y {
+  color: #30b868;
+  padding-bottom: 8px;
+  font-size: 80px;
+}
+
+#banner .banner-content .content-z {
+  color: #ffffff;
+  padding-top: 8px;
+  padding-bottom: 25px;
+}
+
+#banner .banner-content .content-a {
+  gap: 30px;
+  display: inline;
+}
+
+#banner .banner-content .content-a .btn-1 {
+  color: #ffffff;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 5px;
+  background-color: #469165;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  align-items: center;
+}
+
+#banner .banner-content .content-a .btn-2 {
+  color: #ffffff;
+  border: 1px solid white;
+  padding: 13px 18px;
+  border-radius: 5px;
+  background-color: #469165;
+  font-size: 16px;
+  font-weight: 600;
+
+  text-align: center;
+  align-items: center;
+  background-color: transparent;
 }
